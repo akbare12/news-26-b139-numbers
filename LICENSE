@@ -4,6 +4,9 @@ MIT License
 
 Copyright (c) 2026 BkGjXddqMyKqPFGsnwLgApphcZvPeGc14hwCfr1NSaJV
 
+This license covers the news-image-20261126 entry in this repository
+(layout V135, account b139): gen.py, main.py, README.md, entry.png.
+
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
 in the Software without restriction, including without limitation the rights
@@ -21,3 +24,5 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+SPDX-License-Identifier: MIT
